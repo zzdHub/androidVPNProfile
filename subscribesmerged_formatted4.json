@@ -74,7 +74,7 @@
       "tag": "select",
       "outbounds": [
         "direct",
-        "剩余流量：20.25 GB",
+        "剩余流量：0",
         "套餐到期：长期有效",
         "香港🇭🇰",
         "香港🇭🇰1-1电信优化",
@@ -101,8 +101,7 @@
         "台湾🇹🇼原生直连1",
         "香港🇭🇰原生直连",
         "香港🇭🇰2原生直连",
-        "日本🇯🇵直连",
-        "德国🇩🇪直连"
+        "日本🇯🇵直连"
       ],
       "interrupt_exist_connections": true
     },
@@ -111,7 +110,7 @@
       "tag": "direct"
     },
     {
-      "tag": "剩余流量：20.25 GB",
+      "tag": "剩余流量：0",
       "type": "anytls",
       "server": "az.jdzyym.sbs",
       "server_port": 39750,
@@ -161,7 +160,7 @@
     {
       "tag": "香港🇭🇰2",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "ljxjp.l8inn.com",
       "server_port": 19751,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -449,20 +448,6 @@
       },
       "up_mbps": 200,
       "down_mbps": 200
-    },
-    {
-      "tag": "德国🇩🇪直连",
-      "type": "hysteria2",
-      "server": "dgzl.vyunyunnode.top",
-      "server_port": 44088,
-      "password": "1410466f-26da-472a-b47f-518ea4756673",
-      "tls": {
-        "enabled": true,
-        "server_name": "dgzl.vyunyunnode.top",
-        "insecure": true
-      },
-      "up_mbps": 100,
-      "down_mbps": 100
     }
   ],
   "route": {
