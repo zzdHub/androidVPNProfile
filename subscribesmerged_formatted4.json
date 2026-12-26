@@ -13,8 +13,7 @@
       {
         "tag": "Remote-DNS",
         "type": "tls",
-        "server": "dns.google",
-        "domain_resolver": "Local-DNS",
+        "server": "1.1.1.1",
         "detour": "select"
       }
     ],
