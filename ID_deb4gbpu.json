@@ -2,7 +2,7 @@
   {
     "tag": "🇺🇸美国-住宅01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 24602,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -24,7 +24,7 @@
   {
     "tag": "🇺🇸美国-住宅02",
     "type": "vless",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 37363,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -46,7 +46,7 @@
   {
     "tag": "🇺🇸美国-住宅03",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 16624,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -68,7 +68,7 @@
   {
     "tag": "🇺🇸美国-住宅04",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 63414,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -90,7 +90,7 @@
   {
     "tag": "🇨🇳台湾-住宅1-1",
     "type": "vless",
-    "server": "hhsyxjpecegyyds.jiedddym.com",
+    "server": "rbyhyjpyydshdrydnlm.jiedddym.com",
     "server_port": 23368,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -112,7 +112,7 @@
   {
     "tag": "🇨🇳台湾-住宅1-2",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 34948,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -156,7 +156,7 @@
   {
     "tag": "🇨🇳台湾-住宅2-1",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 41619,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -178,7 +178,7 @@
   {
     "tag": "🇨🇳台湾-住宅2-2",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 62532,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -200,7 +200,7 @@
   {
     "tag": "🇨🇳台湾-住宅3-1",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 43900,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -222,7 +222,7 @@
   {
     "tag": "🇨🇳台湾-住宅3-2",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 48229,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -244,7 +244,7 @@
   {
     "tag": "🇨🇳台湾-住宅3",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 20582,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -255,6 +255,72 @@
         "enabled": true,
         "public_key": "KF3Qhj-dZJKIZ4a1QbuKsnnsS3VCaaT0HioRWbZRv00",
         "short_id": "4b93c666f0b3"
+      },
+      "utls": {
+        "enabled": true,
+        "fingerprint": "ios"
+      }
+    },
+    "flow": "xtls-rprx-vision"
+  },
+  {
+    "tag": "🇨🇳香港-原生htk高速1-1",
+    "type": "vless",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
+    "server_port": 35650,
+    "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
+    "tls": {
+      "enabled": true,
+      "server_name": "fastcdn.hoyoverse.com",
+      "insecure": false,
+      "reality": {
+        "enabled": true,
+        "public_key": "e9UVM8YAkVPQhaCvc3Giq8PFQF9hyhBsCwCiLTVt2jE",
+        "short_id": "d386209e3c8658"
+      },
+      "utls": {
+        "enabled": true,
+        "fingerprint": "ios"
+      }
+    },
+    "flow": "xtls-rprx-vision"
+  },
+  {
+    "tag": "🇨🇳香港-原生htk高速1-2",
+    "type": "vless",
+    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server_port": 14881,
+    "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
+    "tls": {
+      "enabled": true,
+      "server_name": "fastcdn.hoyoverse.com",
+      "insecure": false,
+      "reality": {
+        "enabled": true,
+        "public_key": "e9UVM8YAkVPQhaCvc3Giq8PFQF9hyhBsCwCiLTVt2jE",
+        "short_id": "d386209e3c8658"
+      },
+      "utls": {
+        "enabled": true,
+        "fingerprint": "ios"
+      }
+    },
+    "flow": "xtls-rprx-vision"
+  },
+  {
+    "tag": "🇨🇳香港-原生htk高速1-3",
+    "type": "vless",
+    "server": "54.254.247.69",
+    "server_port": 55064,
+    "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
+    "tls": {
+      "enabled": true,
+      "server_name": "fastcdn.hoyoverse.com",
+      "insecure": false,
+      "reality": {
+        "enabled": true,
+        "public_key": "e9UVM8YAkVPQhaCvc3Giq8PFQF9hyhBsCwCiLTVt2jE",
+        "short_id": "d386209e3c8658"
       },
       "utls": {
         "enabled": true,
@@ -288,7 +354,7 @@
   {
     "tag": "🇨🇳香港-原生htk高速2-1",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 47028,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -310,7 +376,7 @@
   {
     "tag": "🇨🇳香港-原生htk高速2-2",
     "type": "vless",
-    "server": "hhsyxjpecegyyds.jiedddym.com",
+    "server": "rbyhyjpyydshdrydnlm.jiedddym.com",
     "server_port": 64384,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -332,7 +398,7 @@
   {
     "tag": "🇨🇳香港-原生htk高速2-3",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 44761,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -376,7 +442,7 @@
   {
     "tag": "🇨🇳香港hkb家宽1-1",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 40621,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -398,7 +464,7 @@
   {
     "tag": "🇨🇳香港hkb家宽1-2",
     "type": "vless",
-    "server": "hhsyxjpecegyyds.jiedddym.com",
+    "server": "rbyhyjpyydshdrydnlm.jiedddym.com",
     "server_port": 63928,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -420,7 +486,7 @@
   {
     "tag": "🇭🇰香港-hkb家宽2-1",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 38834,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -429,8 +495,8 @@
       "insecure": false,
       "reality": {
         "enabled": true,
-        "public_key": "Fio-tlvtpZgerZ_t6v_S7wqGNPxC8YMLGu5KAwS7z1A",
-        "short_id": "325e907420"
+        "public_key": "0jtO2G5boWcAamH5uBx88pGSVdAD3jzrLn3-OJGo4VI",
+        "short_id": "0adf590bab2a"
       },
       "utls": {
         "enabled": true,
@@ -442,7 +508,7 @@
   {
     "tag": "🇭🇰香港-hkb家宽2-2",
     "type": "vless",
-    "server": "hhsyxjpecegyyds.jiedddym.com",
+    "server": "rbyhyjpyydshdrydnlm.jiedddym.com",
     "server_port": 53762,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -451,8 +517,52 @@
       "insecure": false,
       "reality": {
         "enabled": true,
-        "public_key": "Fio-tlvtpZgerZ_t6v_S7wqGNPxC8YMLGu5KAwS7z1A",
-        "short_id": "325e907420"
+        "public_key": "0jtO2G5boWcAamH5uBx88pGSVdAD3jzrLn3-OJGo4VI",
+        "short_id": "0adf590bab2a"
+      },
+      "utls": {
+        "enabled": true,
+        "fingerprint": "ios"
+      }
+    },
+    "flow": "xtls-rprx-vision"
+  },
+  {
+    "tag": "🇭🇰香港-原生hkt高速03-1",
+    "type": "vless",
+    "server": "rbyhyjpyydshdrydnlm.jiedddym.com",
+    "server_port": 44577,
+    "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
+    "tls": {
+      "enabled": true,
+      "server_name": "fastcdn.hoyoverse.com",
+      "insecure": false,
+      "reality": {
+        "enabled": true,
+        "public_key": "OlinIy_as3R6l8-_g8kkQ6cW99rNp4CEHfs_WcPqHXE",
+        "short_id": "0bda799f633e7060"
+      },
+      "utls": {
+        "enabled": true,
+        "fingerprint": "ios"
+      }
+    },
+    "flow": "xtls-rprx-vision"
+  },
+  {
+    "tag": "🇭🇰香港-原生hkt高速03-2",
+    "type": "vless",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
+    "server_port": 10537,
+    "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
+    "tls": {
+      "enabled": true,
+      "server_name": "fastcdn.hoyoverse.com",
+      "insecure": false,
+      "reality": {
+        "enabled": true,
+        "public_key": "OlinIy_as3R6l8-_g8kkQ6cW99rNp4CEHfs_WcPqHXE",
+        "short_id": "0bda799f633e7060"
       },
       "utls": {
         "enabled": true,
@@ -486,7 +596,7 @@
   {
     "tag": "🇭🇰香港-原生hkt高速04-1",
     "type": "vless",
-    "server": "hhsyxjpecegyyds.jiedddym.com",
+    "server": "rbyhyjpyydshdrydnlm.jiedddym.com",
     "server_port": 10967,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -508,7 +618,7 @@
   {
     "tag": "🇭🇰香港-原生hkt高速04-2",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 60432,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -530,7 +640,7 @@
   {
     "tag": "🇰🇷韩国-住宅01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 20903,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -552,7 +662,7 @@
   {
     "tag": "🇰🇷韩国-住宅02",
     "type": "vless",
-    "server": "43.206.237.233",
+    "server": "43.206.229.47",
     "server_port": 46055,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -574,7 +684,7 @@
   {
     "tag": "🇰🇷韩国-住宅03",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 37537,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -640,7 +750,7 @@
   {
     "tag": "🇸🇬新加坡-流媒体01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 35403,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -662,7 +772,7 @@
   {
     "tag": "🇸🇬新加坡-流媒体02",
     "type": "vless",
-    "server": "43.206.237.233",
+    "server": "43.206.229.47",
     "server_port": 28344,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -684,7 +794,7 @@
   {
     "tag": "🇸🇬新加坡-流媒体03",
     "type": "vless",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 46304,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -706,7 +816,7 @@
   {
     "tag": "🇸🇬新加坡-流媒体06",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 65437,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -728,7 +838,7 @@
   {
     "tag": "🇯🇵日本-流媒体01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 29912,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -750,7 +860,7 @@
   {
     "tag": "🇯🇵日本-流媒体02",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 11315,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -772,7 +882,7 @@
   {
     "tag": "🇯🇵日本-流媒体05",
     "type": "vless",
-    "server": "mlxybgsbxgzwdnlmch.jiedddym.com",
+    "server": "mlxyygsgcrgwztjdnlmxmsgnlmchdnlm.jiedddym.com",
     "server_port": 52975,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -794,7 +904,7 @@
   {
     "tag": "🇬🇧英国-住宅01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 48606,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -816,7 +926,7 @@
   {
     "tag": "🇬🇧英国-住宅02",
     "type": "vless",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 20894,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -838,7 +948,7 @@
   {
     "tag": "🇺🇸美国-拉斯维加斯原生01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 58475,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -860,7 +970,7 @@
   {
     "tag": "🇺🇸美国-拉斯维加斯原生02",
     "type": "vless",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 31237,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -882,7 +992,7 @@
   {
     "tag": "🇺🇸美国-纽约原生01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 52327,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -904,7 +1014,7 @@
   {
     "tag": "🇺🇸美国-纽约原生02",
     "type": "vless",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 47420,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -926,7 +1036,7 @@
   {
     "tag": "🇨🇭瑞士-原生01",
     "type": "vless",
-    "server": "13.250.33.238",
+    "server": "54.254.247.69",
     "server_port": 47730,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -948,7 +1058,7 @@
   {
     "tag": "🇯🇵日本-原生优化01",
     "type": "vless",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 33043,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -970,7 +1080,7 @@
   {
     "tag": "🇯🇵日本-原生优化03",
     "type": "vless",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 30960,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -992,7 +1102,7 @@
   {
     "tag": "🇯🇵日本-原生优化02",
     "type": "vless",
-    "server": "43.206.237.233",
+    "server": "43.206.229.47",
     "server_port": 46801,
     "uuid": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1014,7 +1124,7 @@
   {
     "tag": "🇨🇳香港-i-Cable01",
     "type": "anytls",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 65255,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1026,7 +1136,7 @@
   {
     "tag": "🇨🇳香港-i-Cable02",
     "type": "anytls",
-    "server": "43.206.237.233",
+    "server": "43.206.229.47",
     "server_port": 48513,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1038,7 +1148,7 @@
   {
     "tag": "🇨🇳香港-i-Cable03",
     "type": "anytls",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 13021,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1050,7 +1160,7 @@
   {
     "tag": "🇻🇳越南-原生01",
     "type": "anytls",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 32534,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1062,7 +1172,7 @@
   {
     "tag": "🇻🇳越南-原生02",
     "type": "anytls",
-    "server": "43.206.237.233",
+    "server": "43.206.229.47",
     "server_port": 34695,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1074,7 +1184,7 @@
   {
     "tag": "🇻🇳越南-原生03",
     "type": "anytls",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 27585,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1086,7 +1196,7 @@
   {
     "tag": "🇭🇰香港-流媒体01",
     "type": "anytls",
-    "server": "cldpzndbpjcrqwdnlwch.jiedddym.com",
+    "server": "clxgcrbrgaygzxzsradnlm.jiedddym.com",
     "server_port": 28723,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1098,7 +1208,7 @@
   {
     "tag": "🇭🇰香港-流媒体02",
     "type": "anytls",
-    "server": "43.206.237.233",
+    "server": "43.206.229.47",
     "server_port": 18692,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {
@@ -1110,7 +1220,7 @@
   {
     "tag": "🇭🇰香港-流媒体03",
     "type": "anytls",
-    "server": "scsgdsgxjphhyblgwdnlm.jiedddym.com",
+    "server": "sgxjpscsgdnlmzwcsln.jiedddym.com",
     "server_port": 27734,
     "password": "d9041704-e3e6-4b48-b54e-a7fc33a693fc",
     "tls": {

@@ -14,6 +14,7 @@
         "tag": "Remote-DNS",
         "type": "tls",
         "server": "1.1.1.1",
+        //"domain_resolver": "Local-DNS",
         "detour": "select"
       }
     ],
