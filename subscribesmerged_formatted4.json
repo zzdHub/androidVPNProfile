@@ -13,8 +13,7 @@
       {
         "tag": "Remote-DNS",
         "type": "tls",
-        "server": "1.1.1.1",
-        "detour": "select"
+        "server": "8.8.8.8"
       }
     ],
     "rules": [
@@ -111,7 +110,7 @@
     {
       "tag": "剩余流量：0",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 39750,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -123,7 +122,7 @@
     {
       "tag": "套餐到期：长期有效",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 39750,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -135,7 +134,7 @@
     {
       "tag": "香港🇭🇰",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 39750,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -147,7 +146,7 @@
     {
       "tag": "香港🇭🇰1-1电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 29756,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -171,7 +170,7 @@
     {
       "tag": "香港🇭🇰2-2电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 19752,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -183,7 +182,7 @@
     {
       "tag": "新加坡🇸🇬1解锁",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 26630,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -195,7 +194,7 @@
     {
       "tag": "新加坡🇸🇬1-1电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 26631,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -207,7 +206,7 @@
     {
       "tag": "新加坡🇸🇬2-2电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 26639,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -219,7 +218,7 @@
     {
       "tag": "新加坡🇸🇬3解锁ai",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 32661,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -231,7 +230,7 @@
     {
       "tag": "日本🇯🇵1",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 26633,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -243,7 +242,7 @@
     {
       "tag": "日本🇯🇵1-1电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 26635,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -255,7 +254,7 @@
     {
       "tag": "日本🇯🇵2",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35710,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -267,7 +266,7 @@
     {
       "tag": "台湾🇹🇼1play下载1-1",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35814,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -279,7 +278,7 @@
     {
       "tag": "台湾🇹🇼2-2电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35769,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -291,7 +290,7 @@
     {
       "tag": "美国🇺🇸1gpt",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35790,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -303,7 +302,7 @@
     {
       "tag": "美国🇺🇸2gpt",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35796,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -315,7 +314,7 @@
     {
       "tag": "美国🇺🇸2-2电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35797,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -327,7 +326,7 @@
     {
       "tag": "美国🇺🇸3gpt",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35791,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -339,7 +338,7 @@
     {
       "tag": "美国🇺🇸3-3电信优化",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35792,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -351,7 +350,7 @@
     {
       "tag": "美国🇺🇸4gpt",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35698,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -363,7 +362,7 @@
     {
       "tag": "越南🇻🇳1",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35771,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -375,7 +374,7 @@
     {
       "tag": "越南🇻🇳2",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 35773,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -387,7 +386,7 @@
     {
       "tag": "韩国🇰🇷家宽直连1",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 49822,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
@@ -399,7 +398,7 @@
     {
       "tag": "台湾🇹🇼原生直连1",
       "type": "anytls",
-      "server": "az.jdzyym.sbs",
+      "server": "dwcz.jdzyym.sbs",
       "server_port": 56610,
       "password": "1410466f-26da-472a-b47f-518ea4756673",
       "tls": {
